@@ -1,0 +1,106 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Panificadora e Confeitaria Sonho Meu · Foz do Iguaçu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Karla:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--mar:#0e2740;--mar2:#163756;--prato:#52c2bd;--cacau:#3a2118;--creme:#fbf3e4;--vela:#2b4fa0;--doce:#f08a5d}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}html{scroll-behavior:smooth}
+body{font-family:Karla,sans-serif;background:var(--creme);color:var(--cacau);font-size:18px;line-height:1.55;padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Baloo 2',sans-serif;line-height:1.02;font-weight:800}
+.w{padding:72px 22px;max-width:1180px;margin:0 auto}
+.btn,.ped{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:6px;font-weight:700;text-decoration:none;font-size:1.02rem}
+.btn{background:var(--doce);color:#2a1008}
+.btn.ghost{background:transparent;border:2px solid var(--prato);color:var(--prato)}
+.top{background:var(--mar);color:var(--creme)}
+.top .nav{display:flex;justify-content:space-between;align-items:center;padding:14px 22px;font-family:'Baloo 2';font-weight:800;font-size:1.05rem}
+.top .nav a{color:var(--mar);background:var(--prato);padding:8px 16px;border-radius:6px;text-decoration:none;font-family:Karla;font-size:.95rem;font-weight:700}
+.hero{display:grid;grid-template-columns:minmax(0,1fr)}
+.hero .ph{aspect-ratio:4/4.4;overflow:hidden}.hero .ph img{width:100%;height:100%;object-fit:cover}
+.hero .tx{padding:36px 22px 56px}
+.hero h1{font-size:clamp(2.6rem,12vw,5.4rem);color:var(--creme)}
+.hero h1 em{font-style:normal;color:var(--prato)}
+.hero p{margin:18px 0 26px;font-size:1.12rem;max-width:34ch;color:#d5e3ee}
+.hero .bt{display:flex;gap:12px;flex-wrap:wrap}
+.nota{background:var(--prato);color:var(--mar);padding:18px 22px;font-weight:700;text-align:center;font-family:'Baloo 2';font-size:1.15rem}
+.sec h2{font-size:clamp(2.1rem,8vw,3.6rem);margin-bottom:12px}
+.lead{max-width:46ch;margin-bottom:34px;color:#6a4a3c}
+.item{margin-bottom:44px;display:grid;grid-template-columns:minmax(0,1fr);gap:0;background:#fff;border-radius:4px;overflow:hidden;box-shadow:0 2px 0 rgba(58,33,24,.12)}
+.item .pic{aspect-ratio:4/4.3}.item .pic img{width:100%;height:100%;object-fit:cover}
+.item .tx{padding:24px 22px 28px}
+.item .num{font-family:'Baloo 2';font-weight:800;color:#157a75;font-size:1rem;letter-spacing:.1em}
+.item h3{font-size:2rem;margin:4px 0 8px}
+.item p{margin-bottom:18px;max-width:40ch}
+.ped{background:var(--mar);color:var(--creme)}
+.frase{background:var(--mar);color:var(--creme);text-align:center}
+.frase p{font-family:'Baloo 2';font-weight:800;font-size:clamp(1.9rem,7.4vw,3.4rem);line-height:1.08;max-width:18em;margin:0 auto}
+.oc{list-style:none;padding:0;display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+.oc li{background:var(--mar2);color:var(--creme);padding:22px;border-left:8px solid var(--prato);display:grid;gap:4px}
+.oc b{font-family:'Baloo 2';font-size:1.5rem;color:var(--prato)}
+.oc span{color:#d5e3ee}
+.casa{background:#fff}
+.casa .pic{aspect-ratio:4/3.2;margin:22px 0;border-radius:4px;overflow:hidden}.casa .pic img{width:100%;height:100%;object-fit:cover}
+.casa address{font-style:normal;font-weight:700;margin-bottom:16px}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gal div{aspect-ratio:1/1.25;overflow:hidden;border-radius:4px}.gal div:first-child{grid-column:1/-1;aspect-ratio:4/3}
+.gal img{width:100%;height:100%;object-fit:cover}
+.dep{background:var(--prato)}
+.dep figure{background:var(--creme);padding:26px 22px;margin-bottom:16px;border-radius:4px}
+.dep blockquote{font-family:'Baloo 2';font-weight:600;font-size:1.35rem;line-height:1.25}
+.dep figcaption{margin-top:12px;font-weight:700;color:#6a4a3c;font-size:.95rem}
+.pedido{background:var(--cacau);color:var(--creme)}
+.pedido .lead{color:#e6d3c4}
+form fieldset{border:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:18px}
+form legend{font-weight:700;margin-bottom:10px}
+form label:has(input[type=checkbox]){display:flex;align-items:center;padding:12px 14px;border:2px solid #8a6a5a;border-radius:6px}
+form label:has(input[type=checkbox]:checked){background:var(--prato);border-color:var(--prato);color:var(--mar);font-weight:700}
+form label:has(:focus-visible){outline:3px solid var(--doce);outline-offset:2px}
+form input[type=text]{margin:8px 0 18px;padding:0 14px;border-radius:6px;border:2px solid #8a6a5a;background:#fff;color:var(--cacau);display:block}
+[data-msg]{background:rgba(255,255,255,.08);padding:14px;border-radius:6px;margin-bottom:18px;font-size:1rem}
+.duv details{border-bottom:2px solid rgba(58,33,24,.15)}
+.duv summary{font-weight:700;font-size:1.12rem;padding:10px 0}
+.duv details p{padding-bottom:18px;max-width:50ch}
+.hr{background:var(--mar);color:var(--creme)}
+.hr ul{list-style:none;padding:0;margin:20px 0}
+.hr li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid rgba(251,243,228,.2)}
+.hr b{color:var(--prato)}
+footer{background:#081a2c;color:#9db3c6;text-align:center;padding:26px 22px 110px;font-size:.95rem}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;transform:translateY(170%);transition:transform .3s;background:var(--doce);color:#2a1008;min-height:54px}
+.fixo.on{transform:none}
+@media(min-width:900px){
+ .hero{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:92vh}.hero .ph{aspect-ratio:auto;order:2}.hero .tx{align-self:center;padding:60px 6vw}
+ .item{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:stretch}.item.inv .pic{order:2}.item .tx{align-self:center;padding:40px}.item .pic{aspect-ratio:auto;min-height:440px}
+ .oc{grid-template-columns:repeat(3,minmax(0,1fr))}.gal{grid-template-columns:repeat(4,minmax(0,1fr))}.gal div:first-child{grid-column:span 2;aspect-ratio:auto}
+ .dep .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.dep figure{margin:0}
+ .fixo{display:none}
+}
+</style></head><body>
+<header class="top"><div class="nav"><span>Sonho Meu</span><a data-btn data-botao-topo href="https://wa.me/5545998403163?text=Oi%2C%20Sonho%20Meu%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir</a></div>
+<section class="hero"><div class="ph" data-entra="foto"><div class="pic" style="height:100%"><img src="img/hero.jpg" alt="Prato de docinhos de coco e brigadeiros" width="1200" height="1600"></div></div>
+<div class="tx"><h1 data-abre="0">Doce de <em>festa</em>, pão pra <em>mesa</em>.</h1><p data-abre="1">Panificadora e Confeitaria em Foz do Iguaçu: cupcakes, docinhos, pães e o café com leite do dia a dia.</p><div class="bt" data-abre="2" data-cta-topo><a data-btn class="btn" href="https://wa.me/5545998403163?text=Oi%2C%20Sonho%20Meu%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="btn ghost" href="#vitrine">Ver a vitrine</a></div></div></section></header>
+<div class="nota">Nota 4,4 no Google · 225 avaliações</div>
+<section class="sec" id="vitrine"><div class="w"><h2>A vitrine</h2><p class="lead">Cinco coisas boas para pedir hoje. Toque e a mensagem já sai pronta no WhatsApp.</p><article class="item" data-entra="foto"><div class="pic"><img src="img/cup.jpg" alt="Cupcakes com velas" width="1200" height="1000" loading="lazy"></div><div class="tx"><span class="num">01</span><h3>Cupcakes com velas</h3><p>Para o parabéns na mesa: cobertura de coco e uma vela em cada um.</p><a data-btn class="ped" href="https://wa.me/5545998403163?text=Oi%2C%20Sonho%20Meu%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Cupcakes%20com%20velas.%20Qual%20o%20valor%20e%20o%20que%20tem%20hoje%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="item inv" data-entra="foto"><div class="pic"><img src="img/brig.jpg" alt="Brigadeiros e docinhos" width="1200" height="1000" loading="lazy"></div><div class="tx"><span class="num">02</span><h3>Brigadeiros e docinhos</h3><p>Brigadeiro com granulado colorido, beijinho e mais, em bandeja pronta para a festa.</p><a data-btn class="ped" href="https://wa.me/5545998403163?text=Oi%2C%20Sonho%20Meu%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Brigadeiros%20e%20docinhos.%20Qual%20o%20valor%20e%20o%20que%20tem%20hoje%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="item" data-entra="foto"><div class="pic"><img src="img/paes.jpg" alt="Pãezinhos dourados" width="1200" height="1000" loading="lazy"></div><div class="tx"><span class="num">03</span><h3>Pãezinhos dourados</h3><p>Pãezinhos dourados para a mesa do café da manhã e do lanche.</p><a data-btn class="ped" href="https://wa.me/5545998403163?text=Oi%2C%20Sonho%20Meu%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20P%C3%A3ezinhos.%20Qual%20o%20valor%20e%20o%20que%20tem%20hoje%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="item inv" data-entra="foto"><div class="pic"><img src="img/pq.jpg" alt="Pão de queijo com café" width="1200" height="1000" loading="lazy"></div><div class="tx"><span class="num">04</span><h3>Pão de queijo com café</h3><p>O café com leite do dia a dia, com pão de queijo ao lado.</p><a data-btn class="ped" href="https://wa.me/5545998403163?text=Oi%2C%20Sonho%20Meu%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20P%C3%A3o%20de%20queijo%20com%20caf%C3%A9.%20Qual%20o%20valor%20e%20o%20que%20tem%20hoje%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="item" data-entra="foto"><div class="pic"><img src="img/rosq.jpg" alt="Rosquinhas" width="1200" height="1000" loading="lazy"></div><div class="tx"><span class="num">05</span><h3>Rosquinhas</h3><p>Para levar na sacola e comer no caminho.</p><a data-btn class="ped" href="https://wa.me/5545998403163?text=Oi%2C%20Sonho%20Meu%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Rosquinhas.%20Qual%20o%20valor%20e%20o%20que%20tem%20hoje%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></section>
+<section class="frase"><div class="w"><p data-palavras>Café quente, pão na mesa e doce para comemorar. Tudo no mesmo balcão.</p></div></section>
+<section class="sec"><div class="w"><h2>Para quando?</h2><p class="lead">A Sonho Meu serve do café da manhã à festa.</p><ul class="oc"><li><b>Aniversário</b><span>Cupcakes com vela, brigadeiro e beijinho para o parabéns.</span></li><li><b>Café da manhã</b><span>Pãezinhos para começar o dia bem.</span></li><li><b>Lanche da tarde</b><span>Pão de queijo, café com leite e uma rosquinha.</span></li><li><b>Festa em casa</b><span>Bandeja de docinhos para a mesa ficar cheia.</span></li><li><b>Visita chegando</b><span>Passe aqui e leve algo para receber bem.</span></li></ul></div></section>
+<section class="casa"><div class="w"><h2>A casa</h2><p class="lead">Salão amplo com mesas para sentar e tomar o café com calma.</p><div class="pic" data-entra="foto"><div class="pic" style="height:100%;margin:0"><img src="img/casa.jpg" alt="Salão da Panificadora Sonho Meu" width="1200" height="1000" loading="lazy"></div></div><address>Av. Venezuela, 412 · América · Foz do Iguaçu, PR</address><a data-btn class="btn" href="https://maps.google.com/?cid=4499663538461203227" target="_blank" rel="noopener">Ver no mapa</a></div></section>
+<section class="sec"><div class="w"><h2>Mais da vitrine</h2><p class="lead">Um pouco do que sai do balcão.</p><div class="gal"><div><img src="img/paes-todos.jpg" alt="Pãezinhos e enroladinhos" loading="lazy"></div><div><img src="img/cup2.jpg" alt="Cupcakes com coco" loading="lazy"></div><div><img src="img/cafe.jpg" alt="Café e pão de queijo na mesa" loading="lazy"></div><div><img src="img/enrol.jpg" alt="Enroladinhos" loading="lazy"></div><div><img src="img/coco.jpg" alt="Docinhos de coco" loading="lazy"></div></div></div></section>
+<section class="dep"><div class="w"><h2>Quem deu 5 estrelas</h2><p class="lead" style="color:var(--mar)">O que os clientes escreveram no Google.</p><div class="g"><figure data-entra="sobe"><blockquote>“Aquele lugar pra tomar seu café com leite do dia dia com pão de queijo,os atendentes um amor”</blockquote><figcaption>Soraia D. · 5 estrelas no Google</figcaption></figure><figure data-entra="sobe"><blockquote>“Lugar limpo,bom atendimento e boa alimentação.”</blockquote><figcaption>John L. · 5 estrelas no Google</figcaption></figure><figure data-entra="sobe"><blockquote>“Muito bom adorei, lugar bem familiar, quando voltar em Foz vou tomar café ai novamente.”</blockquote><figcaption>Rhayra K. · 5 estrelas no Google</figcaption></figure></div></div></section>
+<section class="pedido"><div class="w"><h2>Monte o pedido</h2><p class="lead">Marque o que quer, escreva um detalhe se precisar e envie. Valores e disponibilidade a casa confirma na conversa.</p>
+<form data-pedido="5545998403163" data-oi="Oi, Sonho Meu! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?"><fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="Cupcakes" checked>Cupcakes</label><label><input type="checkbox" value="Docinhos">Docinhos</label><label><input type="checkbox" value="Pãezinhos">Pãezinhos</label><label><input type="checkbox" value="Pão de queijo">Pão de queijo</label><label><input type="checkbox" value="Rosquinhas">Rosquinhas</label><label><input type="checkbox" value="Café">Café</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Sonho Meu! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="btn" href="https://wa.me/5545998403163" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="sec duv"><div class="w"><h2>Dúvidas</h2><p class="lead">O que mais perguntam.</p>
+<details><summary>Como faço o pedido?</summary><p>Pelo WhatsApp: monte o pedido aqui no site e envie, ou escreva direto.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a casa passa na conversa, conforme o que você pedir.</p></details>
+<details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>Aberto de segunda a sábado, a partir das 6h ou 6h30. Domingo fechado. Veja a tabela abaixo.</p></details>
+<details><summary>Dá para ir até aí?</summary><p>Sim: Av. Venezuela, 412, bairro América, em Foz do Iguaçu.</p></details>
+<details><summary>Encomendo para uma festa?</summary><p>Pergunte no WhatsApp o que dá para fazer e para quando.</p></details></div></section>
+<section class="hr"><div class="w"><h2>Horário e endereço</h2><ul><li><span>Segunda</span><b>06:00 às 19:00</b></li><li><span>Terça</span><b>06:30 às 22:00</b></li><li><span>Quarta</span><b>06:30 às 22:00</b></li><li><span>Quinta</span><b>06:00 às 22:00</b></li><li><span>Sexta</span><b>06:00 às 22:00</b></li><li><span>Sábado</span><b>06:00 às 22:00</b></li><li><span>Domingo</span><b>Fechado</b></li></ul><p>Av. Venezuela, 412 · América · Foz do Iguaçu, PR</p><p style="margin:10px 0 24px">WhatsApp (45) 99840-3163</p><a data-btn class="btn" href="https://wa.me/5545998403163?text=Oi%2C%20Sonho%20Meu%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a></div></section>
+<footer>Panificadora e Confeitaria Sonho Meu · Foz do Iguaçu</footer>
+<a data-btn class="btn fixo" id="fx" href="https://wa.me/5545998403163?text=Oi%2C%20Sonho%20Meu%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.getElementById('fx').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
